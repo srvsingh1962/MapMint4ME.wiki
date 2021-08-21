@@ -1,7 +1,7 @@
 # Building the AR Draw + Measure Experience with UNITY 3D and Integrating it with the present MapMint4ME App
 * Author - [Sourav Singh](https://wiki.osgeo.org/wiki/User:Srvsi)
-* Mentors - [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay), [Rajat Shinde](https://wiki.osgeo.org/wiki/User:RajatShinde), [Venkatesh Raghavan](https://wiki.osgeo.org/wiki/Venkatesh_Raghavan)
-* Organization - [MapMint](http://mapmint.com/), [Osgeo](https://www.osgeo.org/)
+* Mentors - [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay), [Rajat Shinde](https://wiki.osgeo.org/wiki/User:RajatShinde), [Venkatesh Raghavan](https://wiki.osgeo.org/wiki/Venkatesh_Raghavan), [Sittichai choosumrong](https://wiki.osgeo.org/wiki/Sittichai_choosumrong), Samuel Souk aloun
+* Organization - [MapMint](http://mapmint.com/), [OSGeo](https://www.osgeo.org/)
 * Developer Community - [The ZOO Project](http://www.zoo-project.org/)
 
 ## About MapMint:
