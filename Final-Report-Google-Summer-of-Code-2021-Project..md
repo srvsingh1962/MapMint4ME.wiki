@@ -20,7 +20,7 @@ The Idea is basically about enhancing the Augmented Reality experience in the pr
 AR Draw - It’s an AR experience that just lets you draw simple lines using a line renderer in 3D space by touching your screen with a single finger or can be with multiple fingers and moving the phone around the space.
 
 ## MapMint4ME Before Google Summer of Code 2021:
-Before this, the MapMint4ME project was introduced with Augmented Reality experiences. In the previous year, the developer has implemented the AR capabilities with the MapMint4ME project in Java native code and AR core plugin into the project.
+Before this, the MapMint4ME project was introduced with Augmented Reality experiences. In the previous year, the developer implemented the AR capabilities with the MapMint4ME project in Java native code and AR core plugin.
 
 ## What we have done new or added to the project in Google Summer of Code 2021:
 Our project focused on shifting the AR experience written in native android app with java to building the AR Draw experience in UNITY 3D with the below-mentioned features and Add that to the android project as a library to it:
@@ -30,6 +30,8 @@ Our project focused on shifting the AR experience written in native android app 
   * Multicolor options for lines.
   * One or multiple fingers touch draw ability.
 
+**Look more about the Project Here**: [Link](https://github.com/srvsingh1962/ARDraw-MM4ME/blob/main/README.md)
+
 ## Future Opportunities:
 After bringing this AR project to UNITY 3D it opens endless opportunities in the future to all the UNITY developers who are willing to contribute in Open Source. Some of the opportunities are adding multiplayer support to the AR experience, Auto straightening the drawn line to make them perfect, and record the data about lines to the Mapmint server as an anchor.
 
@@ -37,6 +39,7 @@ After bringing this AR project to UNITY 3D it opens endless opportunities in the
 This readme tells you about how can you kick start with the project and build & Contribute from your local machine: [Guide](https://github.com/srvsingh1962/ARDraw-MM4ME/blob/main/README.md)
 
 ## Links:
+* [AR Draw Project Doc](https://github.com/srvsingh1962/ARDraw-MM4ME/blob/main/README.md)
 * [UNITY 3D Project Repository](https://github.com/srvsingh1962/ARDraw-MM4ME)
 * [MM4ME Parent Repository](https://github.com/mapmint/MapMint4ME)
 * [MM4ME Project Repository](https://github.com/srvsingh1962/MapMint4ME)
